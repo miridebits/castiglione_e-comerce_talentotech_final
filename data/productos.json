@@ -1,0 +1,33 @@
+[
+  {
+    "id":1,
+    "nombre":"Haroldo",
+    "precio":1000,
+    "img":"img/gato1.jpeg"
+  },
+  {
+    "id":2,
+    "nombre":"Kenny",
+    "precio":2000,
+    "img":"img/gato2.jpeg"
+  },
+  {
+    "id":3,
+    "nombre":"Marcelito",
+    "precio":300,
+    "img":"img/gato3.jpeg"
+  },
+  {
+    "id":4,
+    "nombre":"Charlotte",
+    "precio":30,
+    "img":"img/gato4.jpeg"
+  },
+  {
+    "id":5,
+    "nombre":"Juan",
+    "precio":2000,
+    "img":"img/gato5.jpeg"
+  }
+
+]
